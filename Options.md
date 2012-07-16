@@ -17,7 +17,7 @@ Creates a new tab on the theme options page
 ```
 
 ## info
-Creates a panel to display text
+Creates a section to output text or html
 
 ###Fields
 * name = display string
@@ -33,7 +33,7 @@ $options[] = array(
 ```
 
 ## text
-Creates an input textbox
+Creates an input field
 
 ###Fields
 * name = display string
@@ -55,7 +55,7 @@ $options[] = array(
 ```
 
 ## textarea
-Creates an normal textarea
+Creates a textarea field
 
 ###Fields
 * name = display string
