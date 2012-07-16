@@ -1,8 +1,6 @@
-The following are all fields to put in the options array and eventually saved in the
-database. Be sure that all 'id' fields use only lowercase and no spaces.
+The following is a list of all the options that can be used with the Options Framework.  The 'id' fields should be lowercase with no spaces.
 
-All fields are contained in an array of arrays that is passed into the options framework.
-
+When options are saved, they are stored as single serialized array in the WordPress database.
 
 ## heading
 Creates a new tab on the theme options page
