@@ -160,7 +160,7 @@ $options[] = array(
     'type' => 'checkbox');
 ```
 
-## multi checkbox
+## multicheck
 Creates a group of checkboxes, with the ability to reselect multiple checkboxes
 
 ###Fields
