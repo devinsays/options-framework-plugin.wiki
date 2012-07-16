@@ -159,7 +159,7 @@ $options[] = array(
 ```
 
 ## multicheck
-Creates a group of checkboxes, with the ability to reselect multiple checkboxes
+Creates a group of checkboxes, with the ability to select multiple items
 
 ###Fields
 * name = display string
