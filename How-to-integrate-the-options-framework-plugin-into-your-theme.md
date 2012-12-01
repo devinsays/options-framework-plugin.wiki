@@ -4,10 +4,10 @@
 
 3. Paste the following code inside your theme's `functions.php`:
 
-		/* Re-define options-framework URL */
+		// Re-define the options-framework URL
 		define( 'OPTIONS_FRAMEWORK_URL', get_template_directory_uri() . '/lib/options-framework/' );
 
-		/* Load the Options Framework Plugin */
+		// Load the Options Framework Plugin
 		if ( !function_exists( 'optionsframework_init' ) ) {
 			define( 'OPTIONS_FRAMEWORK_DIRECTORY', get_template_directory() . '/lib/options-framework/' );
 	    		require_once get_template_directory() . '/lib/options-framework/options-framework.php';
