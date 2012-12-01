@@ -10,7 +10,7 @@
 		// Load the Options Framework Plugin
 		if ( !function_exists( 'optionsframework_init' ) ) {
 			define( 'OPTIONS_FRAMEWORK_DIRECTORY', get_template_directory() . '/lib/options-framework/' );
-	    		require_once get_template_directory() . '/lib/options-framework/options-framework.php';
+			require_once get_template_directory() . '/lib/options-framework/options-framework.php';
 		}
 
 4. Inside `options-framework` there is a folder called `options-check` and inside that is `options.php`. Copy this file into your theme folder.
