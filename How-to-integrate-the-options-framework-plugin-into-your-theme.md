@@ -4,7 +4,7 @@
 
 3. Paste the following code inside your theme's `functions.php`:
 
-		// Re-define options-framework URL
+		/* Re-define options-framework URL */
 		define( 'OPTIONS_FRAMEWORK_URL', get_template_directory_uri() . '/lib/options-framework/' );
 
 		/* Load the Options Framework Plugin */
