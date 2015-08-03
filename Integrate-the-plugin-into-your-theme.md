@@ -1,18 +1,7 @@
 1. Download the `options-framework-plugin`
 
-2. Move the `options-framework` plugin folder inside your theme (in this example, I created a folder inside my theme called `lib` and copied the options-framework folder inside it).
+2. Unzip the zip under your plugin folder by making a new folder titled `options-framework`
 
-3. Paste the following code inside your theme's `functions.php`:
+3. Copy `options.php` and paste it in your theme folder. You can find the file inside `options-framework` under a folder called `options-check`
 
-		// Re-define the options-framework URL
-		define( 'OPTIONS_FRAMEWORK_URL', get_template_directory_uri() . '/lib/options-framework/' );
-
-		// Load the Options Framework Plugin
-		if ( !function_exists( 'optionsframework_init' ) ) {
-			define( 'OPTIONS_FRAMEWORK_DIRECTORY', get_template_directory() . '/lib/options-framework/' );
-			require_once OPTIONS_FRAMEWORK_DIRECTORY . 'options-framework.php';
-		}
-
-4. Inside `options-framework` there is a folder called `options-check` and inside that is `options.php`. Copy this file into your theme folder.
-
-5. Now just customise `options.php` (the one you copied into your theme folder) to suit your needs!
+4. Now just customize `options.php` (the one you copied into your theme folder) to suit your needs!
